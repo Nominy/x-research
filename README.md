@@ -8,7 +8,7 @@ pulled hourly x api counts for september 14–october 11, including reposts. all
 
 these are researcher-flagged accounts, not verified bots. this doesn't establish what caused the drop.
 
-[graphs](https://nafty.is-a.dev/x-research/) · [data and selection rule](data/panel.json)
+[graphs](https://naft.ing/x-research/) · [data and selection rule](data/panel.json)
 
 to rebuild the graphs:
 
